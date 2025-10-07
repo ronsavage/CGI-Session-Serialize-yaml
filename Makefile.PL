@@ -16,6 +16,9 @@ WriteMakefile(
 		'Test::Pod'						=> 0,
 		'YAML::XS'						=> v0.904.0,
     },
+    TEST_REQUIRES => {
+		'Test::More'	=> 1.302210,
+    },
     ABSTRACT => 'Persistent session data in CGI applications',
     AUTHOR => 'Sherzod Ruzmetov <sherzodr@cpan.org>',
     clean => { FILES => [ 't/cgisess.*', 't/sessiondata' ] },
