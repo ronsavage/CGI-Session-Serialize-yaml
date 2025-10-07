@@ -8,6 +8,8 @@ Revision history for Perl distribution CGI::Session::Serialize::yaml
 	- Hence there is no need to set $CGI::Session::Serialize::yaml::Flavour to 'YAML::XS'.
 	- Build.PL MANIFEST META.yml.
 	- Move t/pod.t to xt/author/pod.t.
+	- Add LICENCE file.
+	- Add .gitignore file.
 
 4.26  2010-02-10T13:52:41
 	- Add META.yml.
