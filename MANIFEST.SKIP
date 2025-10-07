@@ -44,4 +44,4 @@
 ^MYMETA.yml$
 ^MYMETA\.json$
 
-^Tree-Persist-.*
+^CGI-Session-Serialize-yaml-.*
